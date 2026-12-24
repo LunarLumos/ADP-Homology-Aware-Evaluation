@@ -1,0 +1,14 @@
+{
+  "layer1": {
+    "single_oof": 0.833292636816117,
+    "best_oof": 0.833292636816117,
+    "gain": 0.0,
+    "choice": null
+  },
+  "layer2": {
+    "single_oof": 0.8327491584256773,
+    "best_oof": 0.8327491584256773,
+    "gain": 0.0,
+    "choice": null
+  }
+}

@@ -1,0 +1,3 @@
+dataset,n,n_pos,n_neg,pct_pos,frag_pos_pct,frag_neg_pct,frag_asymmetry,families_multi,family_purity,purity_null_mean,purity_z,purity_p,length_only_mcc,clusters_at_0.7,cluster_pct,len_pos_mean,len_neg_mean,len_gap
+AB_1,10284,6442,3842,62.6,20.3,9.1,11.2,1157,0.798,0.469,23.5,0.0,0.027,3702,36.0,37.7,37.5,0.2
+AMP_1,8127,5129,2998,63.1,3.1,5.9,2.8,285,0.681,0.502,6.2,0.0,0.042,3755,46.2,37.0,38.3,1.3

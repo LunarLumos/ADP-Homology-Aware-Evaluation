@@ -1,0 +1,12 @@
+{
+  "trials_completed": 133,
+  "best_mcc": 0.8345053200070044,
+  "best_first_at_trial": 39,
+  "trials_flat_at_stop": 94,
+  "planned_trials": 250,
+  "stopped_early": true,
+  "stop_reason": "plateau: no improvement for 94 consecutive trials",
+  "stop_decision": "author decision",
+  "stopped_at": "2026-09-01T14:56:09",
+  "note": "Interim record of the first stop. best_first_at_trial counts from 1 (Optuna trial number 38). The search was resumed afterwards and completed all 250 trials on 2026-09-06; artifacts/phase1_best.json holds the final result."
+}

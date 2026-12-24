@@ -1,0 +1,20 @@
+{
+  "parent_hits": {
+    "human preproinsulin (P01308)": 140,
+    "human glucagon (P01275, 33-61)": 0,
+    "human GLP-1(7-37) (P01275)": 0,
+    "human GLP-2 (P01275)": 0,
+    "exendin-4 (P26349)": 0,
+    "human IAPP / amylin (P10997, 34-70)": 0,
+    "human GIP (P09681, 52-93)": 0
+  },
+  "union_covered": 140,
+  "ind_pos_fragment_of_train": 119,
+  "ind_pos_n": 219,
+  "ind_neg_fragment_of_train": 0,
+  "ind_neg_n": 741,
+  "l2_ind_t1d_frag": 105,
+  "l2_ind_t2d_frag": 7,
+  "proline_t1d": 0.04649857558451977,
+  "proline_t2d": 0.18181363965990932
+}

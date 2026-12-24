@@ -1,0 +1,429 @@
+{
+  "self::L1-train ADP": {
+    "n_ref": 658,
+    "n_query": 658,
+    "nn_mean": 0.8416114449501038,
+    "nn_median": 1.0,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 0.993920972644377,
+      "0.5": 0.9468085106382979,
+      "0.6": 0.7811550151975684,
+      "0.7": 0.7203647416413373,
+      "0.8": 0.6762917933130699,
+      "0.9": 0.5911854103343465,
+      "1.0": 0.5334346504559271
+    }
+  },
+  "self::L1-train non-ADP": {
+    "n_ref": 658,
+    "n_query": 658,
+    "nn_mean": 0.4196203947067261,
+    "nn_median": 0.4117647111415863,
+    "nn_max": 0.8333333134651184,
+    "frac_above": {
+      "0.4": 0.5243161094224924,
+      "0.5": 0.1717325227963526,
+      "0.6": 0.06990881458966565,
+      "0.7": 0.022796352583586626,
+      "0.8": 0.00303951367781155,
+      "0.9": 0.0,
+      "1.0": 0.0
+    }
+  },
+  "self::L2-train T1D": {
+    "n_ref": 500,
+    "n_query": 500,
+    "nn_mean": 0.8634545803070068,
+    "nn_median": 1.0,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 0.978,
+      "0.5": 0.88,
+      "0.6": 0.818,
+      "0.7": 0.776,
+      "0.8": 0.728,
+      "0.9": 0.668,
+      "1.0": 0.6
+    }
+  },
+  "self::L2-train T2D": {
+    "n_ref": 200,
+    "n_query": 200,
+    "nn_mean": 0.7264450788497925,
+    "nn_median": 0.7142857313156128,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 0.965,
+      "0.5": 0.865,
+      "0.6": 0.625,
+      "0.7": 0.51,
+      "0.8": 0.435,
+      "0.9": 0.325,
+      "1.0": 0.305
+    }
+  },
+  "trn->ind::L1 ADP: train -> ind": {
+    "n_ref": 658,
+    "n_query": 219,
+    "nn_mean": 0.84022456407547,
+    "nn_median": 1.0,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 1.0,
+      "0.5": 0.9726027397260274,
+      "0.6": 0.771689497716895,
+      "0.7": 0.6940639269406392,
+      "0.8": 0.6484018264840182,
+      "0.9": 0.589041095890411,
+      "1.0": 0.54337899543379
+    }
+  },
+  "trn->ind::L1 non-ADP: train -> ind": {
+    "n_ref": 658,
+    "n_query": 741,
+    "nn_mean": 0.42687639594078064,
+    "nn_median": 0.4166666567325592,
+    "nn_max": 0.800000011920929,
+    "frac_above": {
+      "0.4": 0.5708502024291497,
+      "0.5": 0.20107962213225372,
+      "0.6": 0.09446693657219973,
+      "0.7": 0.016194331983805668,
+      "0.8": 0.001349527665317139,
+      "0.9": 0.0,
+      "1.0": 0.0
+    }
+  },
+  "trn->ind::L1 ALL: train -> ind": {
+    "n_ref": 1316,
+    "n_query": 960,
+    "nn_mean": 0.6130489110946655,
+    "nn_median": 0.5555555820465088,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 0.9979166666666667,
+      "0.5": 0.9177083333333333,
+      "0.6": 0.340625,
+      "0.7": 0.18333333333333332,
+      "0.8": 0.15208333333333332,
+      "0.9": 0.134375,
+      "1.0": 0.12395833333333334
+    }
+  },
+  "trn->ind::L2 T1D: train -> ind": {
+    "n_ref": 500,
+    "n_query": 155,
+    "nn_mean": 0.8942729234695435,
+    "nn_median": 1.0,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 1.0,
+      "0.5": 0.9161290322580645,
+      "0.6": 0.8709677419354839,
+      "0.7": 0.8258064516129032,
+      "0.8": 0.7806451612903226,
+      "0.9": 0.7161290322580646,
+      "1.0": 0.6774193548387096
+    }
+  },
+  "trn->ind::L2 T2D: train -> ind": {
+    "n_ref": 200,
+    "n_query": 22,
+    "nn_mean": 0.6827741861343384,
+    "nn_median": 0.5833333730697632,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 0.9090909090909091,
+      "0.5": 0.7727272727272727,
+      "0.6": 0.5,
+      "0.7": 0.4090909090909091,
+      "0.8": 0.4090909090909091,
+      "0.9": 0.3181818181818182,
+      "1.0": 0.3181818181818182
+    }
+  },
+  "trn->ind::L2 ALL: train -> ind": {
+    "n_ref": 700,
+    "n_query": 177,
+    "nn_mean": 0.8742803335189819,
+    "nn_median": 1.0,
+    "nn_max": 1.0,
+    "frac_above": {
+      "0.4": 1.0,
+      "0.5": 0.9548022598870056,
+      "0.6": 0.8248587570621468,
+      "0.7": 0.7740112994350282,
+      "0.8": 0.7344632768361582,
+      "0.9": 0.6666666666666666,
+      "1.0": 0.632768361581921
+    }
+  },
+  "adp_clusters@0.5": 34,
+  "adp_clusters@0.6": 245,
+  "adp_clusters@0.7": 317,
+  "adp_clusters@0.8": 352,
+  "adp_clusters@0.9": 414,
+  "adp_clusters@0.95": 442,
+  "adp_clusters@1.0": 452,
+  "examples": {
+    "L1 ADP: train -> ind": [
+      {
+        "identity": 1.0,
+        "test_id": "Positive_111",
+        "test_seq": "QVELGGGPGAG",
+        "train_id": "Positive_384",
+        "train_seq": "EAEDLQVGQVELGGGPGAGSLQPLALEGSLQ"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_95",
+        "test_seq": "VGQVELGGGPGAGSLQP",
+        "train_id": "Positive_384",
+        "train_seq": "EAEDLQVGQVELGGGPGAGSLQPLALEGSLQ"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_94",
+        "test_seq": "REAEDLQVGQVELGGGP",
+        "train_id": "Positive_189",
+        "train_seq": "EAEDLQVGQVELGG"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_93",
+        "test_seq": "QHLCGSHLVEALYLVCG",
+        "train_id": "Positive_196",
+        "train_seq": "HLVEALYLV"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_92",
+        "test_seq": "PAAAFVNQHLCGSHLVE",
+        "train_id": "Positive_5",
+        "train_seq": "PAAAFVNQHLCGSHLV"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_91",
+        "test_seq": "QCCTSICSLYQLENYC",
+        "train_id": "Positive_4",
+        "train_seq": "QCCTSICSLYQL"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_90",
+        "test_seq": "PHLVEALYLVCGERG",
+        "train_id": "Positive_105",
+        "train_seq": "ALYLVCGER"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_88",
+        "test_seq": "WGPDPAAA",
+        "train_id": "Positive_18",
+        "train_seq": "WGPDPAAAFVNQHLCG"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_87",
+        "test_seq": "RLLPLLALL",
+        "train_id": "Positive_157",
+        "train_seq": "MALWMRLLPLLALLAL"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_141",
+        "test_seq": "EILGALLSI",
+        "train_id": "Positive_383",
+        "train_seq": "FGWHRAEILGALLSILCIWVVTGVLVYLACERLLYPDYQIQ"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_142",
+        "test_seq": "SLNYSGVKEL",
+        "train_id": "Positive_501",
+        "train_seq": "SLNYSGVKELILAVDGVLSVHSLHIWS"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_143",
+        "test_seq": "LAVDGVLSV",
+        "train_id": "Positive_399",
+        "train_seq": "ILAVDGVLSV"
+      }
+    ],
+    "L2 T1D: train -> ind": [
+      {
+        "identity": 1.0,
+        "test_id": "Positive_78",
+        "test_seq": "VEQCCTSICSLYQ",
+        "train_id": "Positive_133",
+        "train_seq": "VEQCCTSICSLYQLENYCN"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_81",
+        "test_seq": "FVNQHLCGSHLVEALYL",
+        "train_id": "Positive_118",
+        "train_seq": "LCGSHLVEAL"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_80",
+        "test_seq": "LALEGSLQK",
+        "train_id": "Positive_11",
+        "train_seq": "GAGSLQPLALEGSLQKR"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_79",
+        "test_seq": "GAGSLQPLALEGSLQKRG",
+        "train_id": "Positive_11",
+        "train_seq": "GAGSLQPLALEGSLQKR"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_122",
+        "test_seq": "TMNQVILSAHVATAASRDSQVVRREIA",
+        "train_id": "Positive_436",
+        "train_seq": "ILSAHVATA"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_77",
+        "test_seq": "HLVEALYLVCGERGFF",
+        "train_id": "Positive_23",
+        "train_seq": "HLVEALYLVCGERGF"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_76",
+        "test_seq": "HLCGSHLVEA",
+        "train_id": "Positive_29",
+        "train_seq": "QHLCGSHLVEALYLV"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_75",
+        "test_seq": "VGQVELGGGPGAGSLQP",
+        "train_id": "Positive_150",
+        "train_seq": "QVELGGGPG"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_74",
+        "test_seq": "QHLCGSHLVEALYLVCG",
+        "train_id": "Positive_29",
+        "train_seq": "QHLCGSHLVEALYLV"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_73",
+        "test_seq": "MALWMRLLPLLALLAL",
+        "train_id": "Positive_69",
+        "train_seq": "WMRLLPLLAL"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_71",
+        "test_seq": "PHLVEALYLVCGERG",
+        "train_id": "Positive_49",
+        "train_seq": "HLVEALYLV"
+      },
+      {
+        "identity": 1.0,
+        "test_id": "Positive_70",
+        "test_seq": "WGPDPAAA",
+        "train_id": "Positive_70",
+        "train_seq": "PLLALLALWGPDPAAAFVNQ"
+      }
+    ],
+    "L1 non-ADP: train -> ind": [
+      {
+        "identity": 0.800000011920929,
+        "test_id": "Negative_516",
+        "test_seq": "YCNINEVCHYARRNDKSYWL",
+        "train_id": "Negative_147",
+        "train_seq": "TLPFAYCNIHQVCHYAQRNDRSYWL"
+      },
+      {
+        "identity": 0.75,
+        "test_id": "Negative_661",
+        "test_seq": "GLFKALLKLLKSLWKLLLKAGGC",
+        "train_id": "Negative_316",
+        "train_seq": "GLFEALLELLESLWELLLEA"
+      },
+      {
+        "identity": 0.75,
+        "test_id": "Negative_684",
+        "test_seq": "RQIKIWFQNRRMKWKKDIMGEWGNEIFGAIAGFLG",
+        "train_id": "Negative_270",
+        "train_seq": "RQPKIWFPNRRKPWKK"
+      },
+      {
+        "identity": 0.75,
+        "test_id": "Negative_654",
+        "test_seq": "RQIKIWFQNRRMKWKKTYADFIASGRTGRRNAI",
+        "train_id": "Negative_270",
+        "train_seq": "RQPKIWFPNRRKPWKK"
+      },
+      {
+        "identity": 0.7333333492279053,
+        "test_id": "Negative_716",
+        "test_seq": "RLWMRWYSPWTRRWG",
+        "train_id": "Negative_89",
+        "train_seq": "RLYMRYYSPTTRRYG"
+      },
+      {
+        "identity": 0.7222222089767456,
+        "test_id": "Negative_570",
+        "test_seq": "RLALRLALRALRAALRLA",
+        "train_id": "Negative_445",
+        "train_seq": "ELALELALEALEAALELA"
+      },
+      {
+        "identity": 0.7222222089767456,
+        "test_id": "Negative_625",
+        "test_seq": "KLALQLALQALQAALQLA",
+        "train_id": "Negative_445",
+        "train_seq": "ELALELALEALEAALELA"
+      },
+      {
+        "identity": 0.7222222089767456,
+        "test_id": "Negative_652",
+        "test_seq": "HEHEHEHEHEHEHEHEHEHEGGGGGKLALKLALKALKAALKLA",
+        "train_id": "Negative_445",
+        "train_seq": "ELALELALEALEAALELA"
+      },
+      {
+        "identity": 0.7083333134651184,
+        "test_id": "Negative_630",
+        "test_seq": "RRRRWWWWRRRR",
+        "train_id": "Negative_595",
+        "train_seq": "RRWRRWWRRWWRRWRR"
+      },
+      {
+        "identity": 0.699999988079071,
+        "test_id": "Negative_647",
+        "test_seq": "CELAGIGILTVRKKRRQRRR",
+        "train_id": "Negative_103",
+        "train_seq": "CELAGIGILTVKKKKKQKKK"
+      },
+      {
+        "identity": 0.699999988079071,
+        "test_id": "Negative_620",
+        "test_seq": "CGRKKRLLRQRLLRLLRPPQ",
+        "train_id": "Negative_462",
+        "train_seq": "CGRKKRWWRQRWWRWWRPPQ"
+      },
+      {
+        "identity": 0.699999988079071,
+        "test_id": "Negative_611",
+        "test_seq": "WEAALAEALAEALAEHLAEALAEALEALAA",
+        "train_id": "Negative_582",
+        "train_seq": "WEARLARALARALARHLARALARALRACEA"
+      }
+    ]
+  }
+}

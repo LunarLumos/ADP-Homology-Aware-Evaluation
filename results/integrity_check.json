@@ -1,0 +1,43 @@
+{
+  "passed": [
+    "01_dataset_audit.py touches test data - parse verification and counts",
+    "03_similarity_leakage.py touches test data - mandated train->test homology audit",
+    "04_provenance.py touches test data - fragment-leakage audit",
+    "07_provenance_v2.py touches test data - fragment-family audit",
+    "10_build_benchmark.py touches test data - records cluster membership and identity-to-training",
+    "20a_locked_test_classical.py touches test data - locked evaluation, non-neural predictions",
+    "20b_locked_test_neural.py touches test data - locked evaluation, neural predictions",
+    "20c_locked_test_report.py touches test data - locked evaluation, metrics and statistics",
+    "21_interpretability.py touches test data - post-lock interpretability",
+    "23_figures.py touches test data - plots results already computed",
+    "24_manuscript.py touches test data - reads results files only",
+    "26_integrity_check.py touches test data - this checker",
+    "28_lock_and_test_v2.py touches test data - DECLARED SECOND evaluation - the test set is scored a second time here; both looks are reported side by side and the cross-validated comparison remains primary",
+    "common.py touches test data - defines the paths; performs no analysis",
+    "11_baselines_classical.py (model development) does not reference the test data",
+    "13_deep_models.py (model development) does not reference the test data",
+    "15_hpo.py (model development) does not reference the test data",
+    "16_ablation.py (model development) does not reference the test data",
+    "02_confound_baselines.py (model development) does not reference the test data",
+    "locked_config.json written 08:46:07, before test results at 08:57:14",
+    "layer1: selection by CV MCC under classical = 0.8111423872342641, thresholds fixed at 0.5 and 0.772",
+    "layer2: selection by CV MCC under classical = 0.8094747002740427, thresholds fixed at 0.5 and 0.262",
+    "locked-evaluation banner appears 2 time(s) (expected 2: one per layer, single reporting run)",
+    "2 archived failed attempt(s); 2 produced no metric (crashed before fitting, so they do not count as an evaluation)",
+    "all_cv_results.csv: 408 rows, no NaN in ['MCC', 'AUC', 'ACC']",
+    "deep_models.csv: 72 rows, no NaN in ['MCC', 'AUC', 'ACC']",
+    "baselines_classical.csv: 328 rows, no NaN in ['MCC', 'AUC', 'ACC']",
+    "ablation.csv: 48 rows, no NaN in ['MCC', 'AUC', 'ACC']",
+    "L1tr: 658 positive / 658 negative (expected 658/658)",
+    "L2tr: 500 positive / 200 negative (expected 500/200)",
+    "L1ind: 219 positive / 741 negative (expected 219/741)",
+    "L2ind: 155 positive / 22 negative (expected 155/22)"
+  ],
+  "warnings": [
+    "the independent test set was scored TWICE (20c and 28). This is declared, not hidden, but the second estimate is optimistically biased relative to the first and the manuscript must say so.",
+    "locked_test_results.csv: 63 rows, 59 NaN in ['MCC', 'AUC', 'ACC'] (expected where a stratum has a single class)",
+    "robustness.csv: 28 rows, 18 NaN in ['MCC', 'AUC', 'ACC'] (expected where a stratum has a single class)",
+    "1 REQUIRES VERIFICATION marker(s) in the manuscript"
+  ],
+  "failures": []
+}

@@ -1,0 +1,111 @@
+{
+  "layer1": {
+    "best_mcc": 0.8699713459945692,
+    "params": {
+      "use_AAC": false,
+      "use_DPC": true,
+      "use_KMER3": true,
+      "use_CTD": false,
+      "use_PseAAC": true,
+      "use_PhysChem": true,
+      "use_LENGTH": false,
+      "use_ESM": false,
+      "model": "LGBM",
+      "lgb_n": 700,
+      "lgb_leaves": 103,
+      "lgb_lr": 0.11660511879885224,
+      "lgb_ff": 0.4848461961381452,
+      "lgb_bf": 0.9145424671018322,
+      "lgb_mcs": 12,
+      "lgb_l2": 0.5866528855138013
+    },
+    "blocks": [
+      "DPC",
+      "KMER3",
+      "PseAAC",
+      "PhysChem"
+    ],
+    "use_esm": false,
+    "esm_pca": 0,
+    "dim": 843,
+    "per_partition": {
+      "random": {
+        "MCC": 0.8699713459945692,
+        "MCC_sd": 0.02747857342653578
+      },
+      "greedy0.9": {
+        "MCC": 0.8276583761348226,
+        "MCC_sd": 0.056182103845616324
+      },
+      "greedy0.5": {
+        "MCC": 0.8179326523622417,
+        "MCC_sd": 0.05047857562631839
+      }
+    },
+    "n_trials": 60,
+    "importance": {
+      "model": 0.6998589374007248,
+      "use_ESM": 0.09483136272518244,
+      "use_DPC": 0.07348767276544897,
+      "use_PseAAC": 0.047639357974858514,
+      "use_PhysChem": 0.02356059489939161,
+      "use_KMER3": 0.019666256407645206,
+      "use_AAC": 0.01723380077189958,
+      "use_LENGTH": 0.015812714636749093
+    }
+  },
+  "layer2": {
+    "best_mcc": 0.8804568488603157,
+    "params": {
+      "use_AAC": true,
+      "use_DPC": false,
+      "use_KMER3": false,
+      "use_CTD": true,
+      "use_PseAAC": false,
+      "use_PhysChem": false,
+      "use_LENGTH": true,
+      "use_ESM": false,
+      "model": "XGB",
+      "xgb_n": 700,
+      "xgb_depth": 5,
+      "xgb_lr": 0.030033936922644743,
+      "xgb_sub": 0.6863621170756843,
+      "xgb_col": 0.9955680128393106,
+      "xgb_mcw": 1,
+      "xgb_l2": 0.5004207176779031
+    },
+    "blocks": [
+      "AAC",
+      "CTD",
+      "LENGTH"
+    ],
+    "use_esm": false,
+    "esm_pca": 0,
+    "dim": 294,
+    "per_partition": {
+      "random": {
+        "MCC": 0.8804568488603157,
+        "MCC_sd": 0.03345368612809036
+      },
+      "greedy0.9": {
+        "MCC": 0.844963526277209,
+        "MCC_sd": 0.07171676887608
+      },
+      "greedy0.5": {
+        "MCC": 0.7862760022193074,
+        "MCC_sd": 0.16253960933337758
+      }
+    },
+    "n_trials": 60,
+    "importance": {
+      "model": 0.36646561380156295,
+      "use_ESM": 0.33807596397123035,
+      "use_KMER3": 0.15682406496080048,
+      "use_CTD": 0.036471345681254715,
+      "use_AAC": 0.027381608405904978,
+      "use_LENGTH": 0.02487397831923869,
+      "use_PseAAC": 0.01828871318616554,
+      "use_DPC": 0.018160097794600354
+    }
+  }
+}

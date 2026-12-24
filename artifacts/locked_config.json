@@ -1,0 +1,60 @@
+{
+  "layer1": {
+    "model_name": "ALL_noLen/RF",
+    "source": "classical",
+    "cv_mcc_primary": 0.8111423872342641,
+    "cv_mcc_sd": 0.0537613347153329,
+    "cv_mcc_random": 0.8098774269164588,
+    "proposed_kwargs": {
+      "d": 192,
+      "heads": 2,
+      "layers": 3,
+      "ff": 512,
+      "drop": 0.12872221884230522,
+      "use_conv": true,
+      "use_encoder": false,
+      "use_attnpool": false,
+      "use_physchem": false
+    },
+    "proposed_train": {
+      "lr": 0.0023045075446018145,
+      "wd": 0.0003372968526074999,
+      "batch": 64
+    },
+    "proposed_cv_mcc": 0.6864776974777744,
+    "proposed_is_selected": false,
+    "train_prior": 0.5,
+    "test_prior": 0.228125,
+    "threshold_default": 0.5,
+    "threshold_prior_corrected": 0.771875
+  },
+  "layer2": {
+    "model_name": "ALL_noLen/XGB",
+    "source": "classical",
+    "cv_mcc_primary": 0.8094747002740427,
+    "cv_mcc_sd": 0.0751810130171277,
+    "cv_mcc_random": 0.8484337939329123,
+    "proposed_kwargs": {
+      "d": 128,
+      "heads": 8,
+      "layers": 1,
+      "ff": 128,
+      "drop": 0.1776523842479328,
+      "use_conv": true,
+      "use_encoder": false,
+      "use_attnpool": true,
+      "use_physchem": true
+    },
+    "proposed_train": {
+      "lr": 0.003177054211768768,
+      "wd": 0.001911509887172888,
+      "batch": 32
+    },
+    "proposed_cv_mcc": 0.6297194854437368,
+    "proposed_is_selected": false,
+    "train_prior": 0.7142857142857143,
+    "test_prior": 0.8757062146892656,
+    "threshold_default": 0.5,
+    "threshold_prior_corrected": 0.2619047619047618
+  }
+}

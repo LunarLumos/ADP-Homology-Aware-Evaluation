@@ -1,0 +1,3 @@
+dataset,n,n_pos,n_neg,pct_pos,frag_pos_pct,frag_neg_pct,frag_asymmetry,families_multi,family_purity,purity_null_mean,purity_z,purity_p,length_only_mcc,clusters_at_0.7,cluster_pct,len_pos_mean,len_neg_mean,len_gap
+ADPFuse_L1,2276,877,1399,38.5,41.4,0.0,41.4,105,1.0,0.323,16.1,0.0,0.699,1729,76.0,13.9,26.2,12.3
+ADPFuse_L2,877,655,222,74.7,47.2,24.3,22.9,108,1.0,0.435,14.1,0.0,0.652,363,41.4,15.5,9.4,6.1

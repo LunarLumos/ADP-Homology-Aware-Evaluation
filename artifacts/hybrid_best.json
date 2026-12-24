@@ -1,0 +1,117 @@
+{
+  "layer1": {
+    "best_mcc": 0.8324756189213496,
+    "params": {
+      "use_AAC": false,
+      "use_DPC": true,
+      "use_KMER3": true,
+      "use_CTD": false,
+      "use_PseAAC": true,
+      "use_PhysChem": true,
+      "use_LENGTH": false,
+      "use_ESM": false,
+      "model": "LGBM",
+      "lgb_n": 900,
+      "lgb_leaves": 126,
+      "lgb_lr": 0.17454852850534264,
+      "lgb_ff": 0.41150088161823445,
+      "lgb_bf": 0.9497800867909502,
+      "lgb_mcs": 24,
+      "lgb_l2": 0.8462863782984458
+    },
+    "blocks": [
+      "DPC",
+      "KMER3",
+      "PseAAC",
+      "PhysChem"
+    ],
+    "use_esm": false,
+    "esm_pca": 0,
+    "dim": 843,
+    "per_partition": {
+      "random": {
+        "MCC": 0.8457810131043452,
+        "MCC_sd": 0.03314152376425271
+      },
+      "greedy0.9": {
+        "MCC": 0.8440819825936708,
+        "MCC_sd": 0.05763076491251288
+      },
+      "greedy0.7": {
+        "MCC": 0.8324756189213496,
+        "MCC_sd": 0.05670420068063854
+      },
+      "greedy0.5": {
+        "MCC": 0.826240729285032,
+        "MCC_sd": 0.0452107793738061
+      }
+    },
+    "n_trials": 60,
+    "importance": {
+      "use_PhysChem": 0.387130200812792,
+      "model": 0.2279475012845144,
+      "use_AAC": 0.20808364508241822,
+      "use_KMER3": 0.06060352078677453,
+      "use_DPC": 0.03424536129541697,
+      "use_ESM": 0.0313440620937828,
+      "use_PseAAC": 0.025657382215477063,
+      "use_LENGTH": 0.020123724371641415
+    }
+  },
+  "layer2": {
+    "best_mcc": 0.8107157103493752,
+    "params": {
+      "use_AAC": true,
+      "use_DPC": false,
+      "use_KMER3": false,
+      "use_CTD": true,
+      "use_PseAAC": true,
+      "use_PhysChem": false,
+      "use_LENGTH": true,
+      "use_ESM": false,
+      "model": "HistGB",
+      "hgb_n": 600,
+      "hgb_lr": 0.06614022590589695,
+      "hgb_leaves": 69,
+      "hgb_l2": 0.24949207959024186
+    },
+    "blocks": [
+      "AAC",
+      "CTD",
+      "PseAAC",
+      "LENGTH"
+    ],
+    "use_esm": false,
+    "esm_pca": 0,
+    "dim": 319,
+    "per_partition": {
+      "random": {
+        "MCC": 0.8593813567207214,
+        "MCC_sd": 0.05137484537059227
+      },
+      "greedy0.9": {
+        "MCC": 0.8159830075088866,
+        "MCC_sd": 0.08923435678080373
+      },
+      "greedy0.7": {
+        "MCC": 0.8107157103493752,
+        "MCC_sd": 0.08018079049273664
+      },
+      "greedy0.5": {
+        "MCC": 0.7979908815243764,
+        "MCC_sd": 0.14148795567311762
+      }
+    },
+    "n_trials": 60,
+    "importance": {
+      "use_PseAAC": 0.3869031808941987,
+      "model": 0.152633285449971,
+      "use_PhysChem": 0.11910391332641339,
+      "use_CTD": 0.10287023469681128,
+      "use_AAC": 0.09227861951290325,
+      "use_ESM": 0.07758242023894509,
+      "use_LENGTH": 0.05028227281620537,
+      "use_KMER3": 0.016116570481845414
+    }
+  }
+}

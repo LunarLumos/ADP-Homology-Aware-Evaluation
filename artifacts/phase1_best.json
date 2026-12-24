@@ -1,0 +1,220 @@
+{
+  "layer1": {
+    "best_mcc": 0.8345053200070044,
+    "params": {
+      "use_DPC": true,
+      "use_KMER3": true,
+      "use_PseAAC": true,
+      "use_PhysChem": true,
+      "use_BIOPHYS": true,
+      "use_INTERACT": true,
+      "model": "LGBM",
+      "balanced": false,
+      "lgb_n": 500,
+      "lgb_leaves": 51,
+      "lgb_lr": 0.03474996923072124,
+      "lgb_ff": 0.9147636419071583,
+      "lgb_bf": 0.9057937092413441,
+      "lgb_mcs": 40,
+      "lgb_l2": 0.0074202620692719184
+    },
+    "blocks": [
+      "DPC",
+      "KMER3",
+      "PseAAC",
+      "PhysChem",
+      "BIOPHYS"
+    ],
+    "dim": 946,
+    "use_interact": true,
+    "use_biophys": true,
+    "balanced": false,
+    "n_trials": 250,
+    "per_partition": {
+      "random": {
+        "MCC": 0.8364071679292042,
+        "MCC_sd": 0.029771790638604984
+      },
+      "greedy0.9": {
+        "MCC": 0.8167363935459798,
+        "MCC_sd": 0.06251573942144233
+      },
+      "greedy0.7": {
+        "MCC": 0.8345053200070044,
+        "MCC_sd": 0.054233826653557506
+      },
+      "greedy0.5": {
+        "MCC": 0.8108051731826512,
+        "MCC_sd": 0.043814898665938386
+      }
+    },
+    "comparisons": {
+      "with BIOPHYS": {
+        "mcc": 0.8345053200070044,
+        "n": 229,
+        "model": "LGBM"
+      },
+      "without BIOPHYS": {
+        "mcc": 0.8173762153983647,
+        "n": 21,
+        "model": "LGBM"
+      },
+      "with INTERACT": {
+        "mcc": 0.8345053200070044,
+        "n": 229,
+        "model": "LGBM"
+      },
+      "without INTERACT": {
+        "mcc": 0.8227973058629697,
+        "n": 21,
+        "model": "LGBM"
+      },
+      "balanced weights": {
+        "mcc": 0.8237413505502309,
+        "n": 23,
+        "model": "LGBM"
+      },
+      "unweighted": {
+        "mcc": 0.8345053200070044,
+        "n": 227,
+        "model": "LGBM"
+      },
+      "family:LGBM": {
+        "mcc": 0.8345053200070044,
+        "n": 207
+      },
+      "family:XGB": {
+        "mcc": 0.8115357575944808,
+        "n": 14
+      },
+      "family:HistGB": {
+        "mcc": 0.808808057239949,
+        "n": 13
+      },
+      "family:CatBoost": {
+        "mcc": 0.8053062041935851,
+        "n": 16
+      }
+    },
+    "importance": {
+      "use_INTERACT": 0.37872441266930845,
+      "use_PhysChem": 0.16956540455490773,
+      "use_BIOPHYS": 0.15704594149888673,
+      "use_DPC": 0.09122174965443773,
+      "model": 0.08933350417810902,
+      "balanced": 0.05874925677095243,
+      "use_PseAAC": 0.03156792748565753,
+      "use_KMER3": 0.023791803187740414
+    }
+  },
+  "layer2": {
+    "best_mcc": 0.8350163471420803,
+    "params": {
+      "use_AAC": true,
+      "use_CTD": true,
+      "use_PseAAC": false,
+      "use_LENGTH": false,
+      "use_BIOPHYS": true,
+      "use_INTERACT": true,
+      "model": "LGBM",
+      "balanced": false,
+      "lgb_n": 1200,
+      "lgb_leaves": 125,
+      "lgb_lr": 0.02081909303122246,
+      "lgb_ff": 0.9515492529474306,
+      "lgb_bf": 0.936661839294011,
+      "lgb_mcs": 6,
+      "lgb_l2": 0.002406610597657156
+    },
+    "blocks": [
+      "AAC",
+      "CTD",
+      "BIOPHYS"
+    ],
+    "dim": 396,
+    "use_interact": true,
+    "use_biophys": true,
+    "balanced": false,
+    "n_trials": 250,
+    "per_partition": {
+      "random": {
+        "MCC": 0.8513796597093167,
+        "MCC_sd": 0.062076850093042694
+      },
+      "greedy0.9": {
+        "MCC": 0.8365777346041379,
+        "MCC_sd": 0.08559745485785068
+      },
+      "greedy0.7": {
+        "MCC": 0.8350163471420803,
+        "MCC_sd": 0.07524279646857894
+      },
+      "greedy0.5": {
+        "MCC": 0.7929257821878339,
+        "MCC_sd": 0.13886373298947827
+      }
+    },
+    "comparisons": {
+      "with BIOPHYS": {
+        "mcc": 0.8350163471420803,
+        "n": 161,
+        "model": "LGBM"
+      },
+      "without BIOPHYS": {
+        "mcc": 0.8234561392956982,
+        "n": 89,
+        "model": "LGBM"
+      },
+      "with INTERACT": {
+        "mcc": 0.8350163471420803,
+        "n": 229,
+        "model": "LGBM"
+      },
+      "without INTERACT": {
+        "mcc": 0.8005380349715088,
+        "n": 21,
+        "model": "LGBM"
+      },
+      "balanced weights": {
+        "mcc": 0.8077765128503138,
+        "n": 23,
+        "model": "LGBM"
+      },
+      "unweighted": {
+        "mcc": 0.8350163471420803,
+        "n": 227,
+        "model": "LGBM"
+      },
+      "family:LGBM": {
+        "mcc": 0.8350163471420803,
+        "n": 207
+      },
+      "family:XGB": {
+        "mcc": 0.8105665666541662,
+        "n": 14
+      },
+      "family:HistGB": {
+        "mcc": 0.8168302988359513,
+        "n": 13
+      },
+      "family:CatBoost": {
+        "mcc": 0.7966061521366963,
+        "n": 16
+      }
+    },
+    "early_stopped": false,
+    "planned_trials": 250,
+    "stop_reason": null,
+    "trials_flat_at_stop": null,
+    "importance": {
+      "use_INTERACT": 0.5202522090180896,
+      "use_CTD": 0.288464043438842,
+      "use_AAC": 0.1088988773441863,
+      "model": 0.06580160716348708,
+      "use_BIOPHYS": 0.00931478957955703,
+      "use_LENGTH": 0.0031108268176598735,
+      "balanced": 0.00252442314042812,
+      "use_PseAAC": 0.0016332234977501957
+    }
+  }
+}

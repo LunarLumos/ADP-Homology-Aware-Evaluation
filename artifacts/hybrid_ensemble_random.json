@@ -1,0 +1,127 @@
+{
+  "layer1": {
+    "objective": "random",
+    "k": 1,
+    "calibrated": false,
+    "oof_mcc": 0.8693049274624924,
+    "single_oof_mcc": 0.8693049274624924,
+    "gain": 0.0,
+    "configs": [
+      {
+        "use_AAC": false,
+        "use_DPC": true,
+        "use_KMER3": true,
+        "use_CTD": false,
+        "use_PseAAC": true,
+        "use_PhysChem": true,
+        "use_LENGTH": false,
+        "use_ESM": false,
+        "model": "LGBM",
+        "lgb_n": 700,
+        "lgb_leaves": 103,
+        "lgb_lr": 0.11660511879885224,
+        "lgb_ff": 0.4848461961381452,
+        "lgb_bf": 0.9145424671018322,
+        "lgb_mcs": 12,
+        "lgb_l2": 0.5866528855138013
+      }
+    ],
+    "blocks": [
+      [
+        "DPC",
+        "KMER3",
+        "PseAAC",
+        "PhysChem"
+      ]
+    ],
+    "use_esm": [
+      false
+    ]
+  },
+  "layer2": {
+    "objective": "random",
+    "k": 3,
+    "calibrated": true,
+    "oof_mcc": 0.8978725808060352,
+    "single_oof_mcc": 0.8795497705285749,
+    "gain": 0.0183228102774603,
+    "configs": [
+      {
+        "use_AAC": true,
+        "use_DPC": false,
+        "use_KMER3": false,
+        "use_CTD": true,
+        "use_PseAAC": false,
+        "use_PhysChem": false,
+        "use_LENGTH": true,
+        "use_ESM": false,
+        "model": "XGB",
+        "xgb_n": 700,
+        "xgb_depth": 5,
+        "xgb_lr": 0.030033936922644743,
+        "xgb_sub": 0.6863621170756843,
+        "xgb_col": 0.9955680128393106,
+        "xgb_mcw": 1,
+        "xgb_l2": 0.5004207176779031
+      },
+      {
+        "use_AAC": true,
+        "use_DPC": false,
+        "use_KMER3": false,
+        "use_CTD": true,
+        "use_PseAAC": false,
+        "use_PhysChem": false,
+        "use_LENGTH": true,
+        "use_ESM": false,
+        "model": "XGB",
+        "xgb_n": 700,
+        "xgb_depth": 6,
+        "xgb_lr": 0.05623426409781549,
+        "xgb_sub": 0.6499415686593679,
+        "xgb_col": 0.9974108185279453,
+        "xgb_mcw": 2,
+        "xgb_l2": 0.15534479547047403
+      },
+      {
+        "use_AAC": true,
+        "use_DPC": false,
+        "use_KMER3": false,
+        "use_CTD": true,
+        "use_PseAAC": false,
+        "use_PhysChem": false,
+        "use_LENGTH": true,
+        "use_ESM": false,
+        "model": "XGB",
+        "xgb_n": 800,
+        "xgb_depth": 5,
+        "xgb_lr": 0.034628963385812714,
+        "xgb_sub": 0.6429297858088546,
+        "xgb_col": 0.9983728742960705,
+        "xgb_mcw": 1,
+        "xgb_l2": 0.12137201468550708
+      }
+    ],
+    "blocks": [
+      [
+        "AAC",
+        "CTD",
+        "LENGTH"
+      ],
+      [
+        "AAC",
+        "CTD",
+        "LENGTH"
+      ],
+      [
+        "AAC",
+        "CTD",
+        "LENGTH"
+      ]
+    ],
+    "use_esm": [
+      false,
+      false,
+      false
+    ]
+  }
+}

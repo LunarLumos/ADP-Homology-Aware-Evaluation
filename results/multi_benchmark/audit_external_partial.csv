@@ -1,0 +1,2 @@
+dataset,n,n_pos,n_neg,pct_pos,frag_pos_pct,frag_neg_pct,frag_asymmetry,families_multi,family_purity,purity_null_mean,purity_z,purity_p,length_only_mcc,clusters_at_0.7,cluster_pct,len_pos_mean,len_neg_mean,len_gap
+AV_1,3821,2355,1466,61.6,20.2,2.1,18.1,194,0.948,0.388,17.5,0.0,0.232,1974,51.7,22.4,22.6,0.2

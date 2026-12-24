@@ -1,0 +1,9 @@
+layer,partition,model,MCC,AUC,n,blocks,dims,seconds
+layer1,random,ADP-Fuse design (rebuild),0.8299,0.9737,1316,14,2484,585.8
+layer1,greedy0.9,ADP-Fuse design (rebuild),0.7909,0.965,1316,14,2484,838.7
+layer1,greedy0.7,ADP-Fuse design (rebuild),0.7732,0.9565,1316,14,2484,737.8
+layer1,greedy0.5,ADP-Fuse design (rebuild),0.7784,0.96,1316,14,2484,760.9
+layer2,random,ADP-Fuse design (rebuild),0.9083,0.9904,700,14,2484,494.9
+layer2,greedy0.9,ADP-Fuse design (rebuild),0.8582,0.9819,700,14,2484,502.1
+layer2,greedy0.7,ADP-Fuse design (rebuild),0.7639,0.9601,700,14,2484,454.6
+layer2,greedy0.5,ADP-Fuse design (rebuild),0.8122,0.959,700,14,2484,455.6

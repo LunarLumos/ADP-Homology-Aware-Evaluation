@@ -1,0 +1,195 @@
+{
+  "layer1": {
+    "residue_attribution": {
+      "V": 0.16645279036292546,
+      "L": 0.1579955884780007,
+      "I": 0.1458798430182717,
+      "M": 0.1394299706991981,
+      "Y": 0.1313793020589011,
+      "G": 0.1145935660849015,
+      "A": 0.10034732268406794,
+      "W": 0.09933360417683919,
+      "E": 0.09887582725948757,
+      "C": 0.09779618978500366,
+      "H": 0.08987511288036,
+      "Q": 0.08223562177858855,
+      "K": 0.0760870784521103,
+      "P": 0.07564478806960277,
+      "F": 0.06941387158903209,
+      "S": 0.06341011273233514,
+      "N": 0.04950658570636402,
+      "D": 0.04540288291479412,
+      "T": 0.042921609348720975,
+      "R": 0.03669260984117335
+    },
+    "motifs": [],
+    "n_preproinsulin_fragments_in_top60": 15
+  },
+  "layer2": {
+    "residue_attribution": {
+      "T": 0.05753715786462029,
+      "I": 0.055622126097264496,
+      "N": 0.05402843939497116,
+      "L": 0.04833781483429897,
+      "R": 0.04738515256238835,
+      "F": 0.04469234623799199,
+      "V": 0.0433708156206619,
+      "C": 0.0414875751292264,
+      "S": 0.03749621052942846,
+      "H": 0.033975860420263036,
+      "Y": 0.03200157945975661,
+      "M": 0.031423608522589616,
+      "E": 0.023384220821604337,
+      "G": 0.02093086727810177,
+      "Q": 0.01995708912404047,
+      "K": 0.0198516845703125,
+      "D": 0.014307324595462818,
+      "A": 0.013939148721822756,
+      "P": 0.009396415792013469,
+      "W": 0.007859035084644953
+    },
+    "motifs": [
+      {
+        "motif": "VIS",
+        "pos": 10,
+        "neg": 0,
+        "ratio": 11.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "ATH",
+        "pos": 9,
+        "neg": 0,
+        "ratio": 10.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "FRM",
+        "pos": 9,
+        "neg": 0,
+        "ratio": 10.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "AFT",
+        "pos": 7,
+        "neg": 0,
+        "ratio": 8.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "FFR",
+        "pos": 7,
+        "neg": 0,
+        "ratio": 8.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "LIA",
+        "pos": 6,
+        "neg": 0,
+        "ratio": 7.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "YLV",
+        "pos": 5,
+        "neg": 0,
+        "ratio": 6.0,
+        "in_preproinsulin": true
+      },
+      {
+        "motif": "ALS",
+        "pos": 5,
+        "neg": 0,
+        "ratio": 6.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "FIF",
+        "pos": 4,
+        "neg": 0,
+        "ratio": 5.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "ALP",
+        "pos": 4,
+        "neg": 0,
+        "ratio": 5.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "RLI",
+        "pos": 4,
+        "neg": 0,
+        "ratio": 5.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "MIA",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "SLT",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "VLA",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "TLK",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "ILL",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "DRS",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "FLI",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "DID",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": false
+      },
+      {
+        "motif": "HLV",
+        "pos": 3,
+        "neg": 0,
+        "ratio": 4.0,
+        "in_preproinsulin": true
+      }
+    ],
+    "n_preproinsulin_fragments_in_top60": 4
+  }
+}

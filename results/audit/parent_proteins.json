@@ -1,0 +1,37 @@
+[
+  {
+    "parent": "INS_HUMAN Insulin (P01308)",
+    "length": 110,
+    "fragments": 140,
+    "t1d": 140,
+    "t2d": 0
+  },
+  {
+    "parent": "CASB_BOVIN Beta-casein (P02666)",
+    "length": 224,
+    "fragments": 61,
+    "t1d": 0,
+    "t2d": 61
+  },
+  {
+    "parent": "LACB_BOVIN Beta-lactoglobulin (P02754)",
+    "length": 178,
+    "fragments": 12,
+    "t1d": 0,
+    "t2d": 12
+  },
+  {
+    "parent": "CASA1_BOVIN Alpha-S1-casein (P02662)",
+    "length": 214,
+    "fragments": 3,
+    "t1d": 0,
+    "t2d": 3
+  },
+  {
+    "parent": "IAPP_HUMAN Islet amyloid polypeptide (P10997)",
+    "length": 89,
+    "fragments": 2,
+    "t1d": 2,
+    "t2d": 0
+  }
+]
